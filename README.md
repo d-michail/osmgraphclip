@@ -1,8 +1,11 @@
 # OSMGraphCLIP: Learning Global Location Representations from OpenStreetMap Graphs
 
+[![SIGSPATIAL '26](https://img.shields.io/badge/SIGSPATIAL-2026-blue.svg)](https://doi.org/10.1145/3841645.3842950)
 [![arXiv](https://img.shields.io/badge/arXiv-2606.08046-b31b1b.svg)](https://arxiv.org/abs/2606.08046)
 
 **OSMGraphCLIP** is a CLIP-style contrastive model that learns joint embeddings of OpenStreetMap (OSM) heterogeneous graphs and geographic coordinates, producing a global location encoder.
+
+Accepted at [**ACM SIGSPATIAL '26**](https://doi.org/10.1145/3841645.3842950) (The 34th ACM International Conference on Advances in Geographic Information Systems). A preprint is also available on [arXiv](https://arxiv.org/abs/2606.08046).
 
 The model is trained by aligning two encoders:
 - a **graph encoder** (`OSMHeteroGAT`) that processes a heterogeneous OSM graph (points, lines, polygons with CLIP/SBERT node features) at a given location, and
@@ -120,17 +123,23 @@ See `AGENTS.md` for the full flag reference for all scripts.
 
 ## Citation
 
+If you use this work, please cite the SIGSPATIAL '26 paper:
+
 ```bibtex
-@misc{michail2026osmgraphcliplearninggloballocation,
-      title={OSMGraphCLIP: Learning Global Location Representations from OpenStreetMap Graphs}, 
-      author={Dimitrios Michail and Eleni Saka and Ioannis Giannopoulos and Ioannis Papoutsis},
+@inproceedings{michail2026osmgraphclip,
+      title={OSMGraphCLIP: Learning Global Location Representations from OpenStreetMap Graphs},
+      author={Michail, Dimitrios and Saka, Eleni and Giannopoulos, Ioannis and Papoutsis, Ioannis},
+      booktitle={Proceedings of the 34th ACM International Conference on Advances in Geographic Information Systems},
+      series={SIGSPATIAL '26},
+      location={Riverside, CA, USA},
       year={2026},
-      eprint={2606.08046},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI},
-      url={https://arxiv.org/abs/2606.08046}, 
+      publisher={ACM},
+      doi={10.1145/3841645.3842950},
+      url={https://doi.org/10.1145/3841645.3842950},
 }
 ```
+
+A preprint is also available on [arXiv](https://arxiv.org/abs/2606.08046).
 
 ## Acknowledgements
 
